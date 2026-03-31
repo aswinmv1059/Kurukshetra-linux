@@ -1,0 +1,6 @@
+.vercel
+node_modules/
+dist/
+release/
+*.log
+ios-web/

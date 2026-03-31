@@ -1,0 +1,9 @@
+{
+  "appId": "com.aswinmv.kurukshetraapp",
+  "appName": "Kurukshetra",
+  "webDir": "ios-web",
+  "bundledWebRuntime": false,
+  "server": {
+    "iosScheme": "capacitor"
+  }
+}
